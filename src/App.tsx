@@ -1,13 +1,11 @@
-import { Container } from 'react-bootstrap';
 import './App.css'
 import 'bootstrap/dist/css/bootstrap.min.css';
+import { Layout } from './layout/Layout';
 
 function App() {
   return (
     <>
-      <Container className="my-4">
-        <p>Hola mundo!</p>
-      </Container>
+      <Layout />
     </>
   )
 }
